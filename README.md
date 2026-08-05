@@ -77,16 +77,6 @@ An AI-powered recruitment platform built with modern web technologies.
 
 
 
-## 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=leila140&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
----
-
-
-
-
 
 ## 📚 Currently Learning
 
