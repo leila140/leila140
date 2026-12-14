@@ -1,113 +1,34 @@
-<h1 align="center">Hi 👋, I'm Leila Zouyten</h1>
+# Hi 👋, I'm Leila Zouyten
 
-<h3 align="center">
-Full Stack Developer | Passionate about building modern web applications
-</h3>
+**Full Stack Developer** | React • Node.js • Laravel • Python
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=leila140&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-</p>
+🇬🇧 I'm looking for an Ausbildung as an application developer (Fachinformatikerin
+Anwendungsentwicklung) in Germany, starting September 2027.
 
 ---
 
-## 👩‍💻 About Me
+## About me
+I enjoy turning ideas into real, working web applications, writing clean and
+maintainable code, and learning new technologies. I have a Diplôme en
+Développement Digital (16.90/20) and I speak Arabic, French and English, and I am
+learning German.
 
-I'm a **Full Stack Developer** passionate about creating scalable, responsive, and user-friendly web applications.
+## Projects
+- 🧑‍💼 **[TalentHire](https://github.com/leila140/TalentHire)**: AI-powered recruitment platform (React, Node.js, MongoDB)
+- 🍽️ **[restaurant-saas](https://github.com/leila140/restaurant-saas)**: restaurant management with real-time orders (React, Node.js, Socket.io)
+- 📋 **[job-application-tracker](https://github.com/leila140/job-application-tracker)**: Bewerbungs-Tracker with reminders and CSV export (Python, Flask, SQLite)
 
-I enjoy turning ideas into real-world solutions, writing clean and maintainable code, and continuously learning new technologies to improve my skills.
+## Tech stack
+JavaScript • TypeScript • React • Node.js • Python • Flask • PHP/Laravel •
+MongoDB • MySQL • SQLite • Git
 
-- 🔭 Currently working on **TalentHire**
-- 🌱 Currently learning **TypeScript, Next.js, Docker, and System Design**
-- 💡 Interested in Web Development, Backend Architecture, and Artificial Intelligence
-- 🚀 Always looking for new challenges and opportunities to grow
+## Currently learning
+TypeScript • Next.js • Docker • System Design • Deutsch 🇩🇪
 
----
-
-## 🛠️ Tech Stack
-
-### Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,js,html,css,bootstrap,tailwind" />
-</p>
-
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel" />
-</p>
-
-### Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
-</p>
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,npm" />
-</p>
-
----
-
-## 🚀 Featured Projects
-
-### 🤖 TalentHire
-
-An AI-powered recruitment platform built with modern web technologies.
-
-**Tech Stack**
-- React
-- TypeScript
-- Node.js
-- Express.js
-- MongoDB
-- JWT Authentication
-
-**Features**
-- User Authentication
-- Recruiter Dashboard
-- Candidate Dashboard
-- Job Management
-- Resume Upload
-- Responsive Design
-
----
-
-
-
-
-## 📚 Currently Learning
-
-- TypeScript
-- Next.js
-- Docker
-- REST API Best Practices
-- Software Architecture
-
----
-
-## 🤝 Connect With Me
-
-<p align="left">
-
-<a href="mailto:zouytenleila@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" />
-</a>
-
-<a href="https://github.com/leila140">
-<img src="https://skillicons.dev/icons?i=github" />
-</a>
-
-<a href="https://linkedin.com/in/leila-zouyten/">
-<img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-
-</p>
-
----
-
-<p align="center">
-<i>"Code is more than syntax—it's about creating solutions that make a difference."</i>
-</p>
+## Contact
+📍 Laâyoune, Morocco 
+📧 zouytenleila@gmail.com
+💼 LinkedIn:(https://www.linkedin.com/in/leila-zouyten/)
+📧 your-email@example.com
+🔗 Portfolio: your-portfolio-link
+💼 LinkedIn: your-linkedin-link
