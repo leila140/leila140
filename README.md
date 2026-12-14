@@ -29,6 +29,4 @@ TypeScript • Next.js • Docker • System Design • Deutsch 🇩🇪
 📍 Laâyoune, Morocco 
 📧 zouytenleila@gmail.com
 💼 LinkedIn:(https://www.linkedin.com/in/leila-zouyten/)
-📧 your-email@example.com
-🔗 Portfolio: your-portfolio-link
-💼 LinkedIn: your-linkedin-link
+
