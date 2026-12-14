@@ -2,8 +2,6 @@
 
 **Full Stack Developer** | React • Node.js • Laravel • Python
 
-🇬🇧 I'm looking for an Ausbildung as an application developer (Fachinformatikerin
-Anwendungsentwicklung) in Germany, starting September 2027.
 
 ---
 
