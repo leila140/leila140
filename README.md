@@ -1,8 +1,7 @@
 # Leila Zouyten
 **Full Stack Developer** · React · Node.js · Laravel · Python
 
-I build web applications from idea to deployment: clean, maintainable code with a focus on real-world use. Graduate in Digital Development (16.90/20), based in Laâyoune, Morocco. Open to opportunities in Germany.
-
+I build web applications from idea to deployment: clean, maintainable code with a focus on real-world use. Graduate in Digital Development, based in Laâyoune, Morocco. 
 ---
 
 ## Featured Projects
